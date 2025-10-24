@@ -1,7 +1,7 @@
 // src/components/Home.jsx
 import React from "react";
 import "./Home.css";
-import fondo from "../assets/images/fondo.png";
+import fondo from "../assets/images/fondo.webp";
 import personaje1 from "../assets/images/personaje1.png";
 import personaje2 from "../assets/images/personaje2.png";
 import startButton from "../assets/images/start.png";

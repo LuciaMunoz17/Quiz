@@ -1,9 +1,9 @@
 // src/components/Indice.jsx
 import React from "react";
 import "./Indice.css";
-import fondo from "../assets/images/fondo.png";
-import moneda from "../assets/images/coin.png";
-import torre from "../assets/images/tower.png";
+import fondo from "../assets/images/fondo.webp";
+import moneda from "../assets/images/moneda.png";
+import torre from "../assets/images/torre.webp";
 import { useNavigate } from "react-router-dom";
 
 function Indice() {

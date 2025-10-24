@@ -1,62 +1,50 @@
-/* src/components/Home.css */
 .home {
   position: relative;
   width: 100vw;
   height: 100vh;
   overflow: hidden;
-  background-color: #9be3ff;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  background-color: #000;
+  background-image: url("../assets/images/fondo.webp");
+  background-size: cover;
+  background-position: center;
   font-family: "Press Start 2P", cursive;
-  color: #2d2250;
+  color: #1a093e;
   text-align: center;
 }
 
-.fondo {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  z-index: 0;
+/* --- Texto principal --- */
+.home h1 {
+  font-size: 3rem; /* 🔺 Más grande */
+  color: #2b236e;
+  text-shadow: 3px 3px 0 #00ffea, 5px 5px 0 #1a093e;
+  margin-bottom: 0.8rem;
+  letter-spacing: 3px;
 }
 
-.contenido {
-  z-index: 2;
-}
-
-h1 {
-  font-size: 2rem;
-  margin-bottom: 0.5rem;
-}
-
-h2 {
-  font-size: 1rem;
+.home h2 {
+  font-size: 1.2rem;
+  color: #0e1b4d;
   margin-bottom: 2rem;
 }
 
+/* --- Personajes --- */
 .personajes {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 20px;
+  gap: 80px;
 }
 
 .personaje {
-  width: 120px;
+  width: 180px; /* 🔺 Más grandes */
   animation: flotar 2s ease-in-out infinite alternate;
 }
 
-/* 🪄 Animación simple de flotar */
-@keyframes flotar {
-  from {
-    transform: translateY(0);
-  }
-  to {
-    transform: translateY(-10px);
-  }
-}
-
+/* --- Botón Start --- */
 .start-btn {
   background: none;
   border: none;
@@ -69,6 +57,16 @@ h2 {
 }
 
 .start-btn img {
-  width: 120px;
+  width: 160px;
   image-rendering: pixelated;
+}
+
+/* --- Animación de flotar --- */
+@keyframes flotar {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-12px);
+  }
 }
